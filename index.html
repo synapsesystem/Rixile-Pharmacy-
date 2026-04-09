@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rixile Pharmacy — Dwarsloop, Mpumalanga</title>
+  <meta name="description" content="Rixile Pharmacy in Dwarsloop, Mpumalanga. Book consultations online, prescription medication, chronic meds, health advice. Call 013 797 1865."/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ════════ NAVIGATION ════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">💊</div>
+      <div>
+        <div class="nav-brand-name">Rixile Pharmacy</div>
+        <div class="nav-brand-sub">Dwarsloop · Mpumalanga</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#booking">Book Appointment</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-ctas">
+      <a href="tel:0137971865" class="nav-btn nav-btn-ghost">📞 Call</a>
+      <a href="https://wa.me/27827157715" target="_blank" class="nav-btn nav-btn-wa">💬 WhatsApp</a>
+      <button class="nav-btn nav-btn-blue" onclick="scrollToBooking()">📅 Book Now</button>
+    </div>
+    <button class="nav-hamburger" onclick="toggleMenu()" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMenu()">💊 Services</a>
+    <a href="#booking" onclick="closeMenu()">📅 Book Appointment</a>
+    <a href="#about" onclick="closeMenu()">👨‍⚕️ About</a>
+    <a href="#reviews" onclick="closeMenu()">⭐ Reviews</a>
+    <a href="#hours" onclick="closeMenu()">🕐 Trading Hours</a>
+    <a href="#contact" onclick="closeMenu()">📍 Contact</a>
+    <div class="mobile-menu-btns">
+      <a href="tel:0137971865" class="nav-btn nav-btn-blue" style="flex:1;text-align:center;padding:13px;">📞 Call Now</a>
+      <a href="https://wa.me/27827157715" target="_blank" class="nav-btn nav-btn-wa" style="flex:1;text-align:center;padding:13px;">💬 WhatsApp</a>
+    </div>
+  </div>
+
+
+  <!-- ════════ HERO ════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grid"></div>
+    <div class="hero-orb1"></div>
+    <div class="hero-orb2"></div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-pill">
+          <span class="hero-pill-dot"></span>
+          Now Open · Dwarsloop, Mpumalanga
+        </div>
+        <h1>Rixile Pharmacy</h1>
+        <p class="hero-sub">"Your health, our priority"</p>
+        <div class="hero-btns">
+          <button class="hero-btn hero-btn-book" onclick="scrollToBooking()"><span>📅</span> Book Appointment</button>
+          <a href="tel:0137971865" class="hero-btn hero-btn-call"><span>📞</span> Call Us</a>
+          <a href="https://wa.me/27827157715" target="_blank" class="hero-btn hero-btn-wa"><span>💬</span> WhatsApp</a>
+        </div>
+        <div class="hero-strip">
+          <span class="hs-item"><span>📍</span> Dwarsloop, Phase 1</span>
+          <span class="hs-item"><span>🕐</span> Mon–Sat: Open</span>
+          <span class="hs-item"><span>💳</span> All medical aids</span>
+          <span class="hs-item"><span>⭐</span> 4.9 / 5 stars</span>
+        </div>
+      </div>
+
+      <!-- hero right intentionally empty on desktop -->
+    </div>
+  </section>
+
+
+  <!-- ════════ TRUST BAR ════════ -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <span class="tb-item"><span>✅</span> Registered Pharmacist</span>
+      <span class="tb-item"><span>💳</span> All Major Medical Aids</span>
+      <span class="tb-item"><span>🏥</span> Chronic Medication Managed</span>
+      <span class="tb-item"><span>⭐</span> 4.9 Star Rating</span>
+      <span class="tb-item"><span>📍</span> Dwarsloop Phase 1</span>
+    </div>
+  </div>
+
+
+  <!-- ════════ SERVICES ════════ -->
+  <section class="sec" id="services">
+    <div class="sec-inner">
+      <div class="reveal">
+        <div class="sec-eyebrow">What We Offer</div>
+        <h2 class="sec-title">Our Services</h2>
+        <p class="sec-desc">Comprehensive pharmacy care for individuals and families — professional, accessible, and close to home.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc reveal reveal-d1">
+          <div class="svc-ico">💊</div>
+          <div class="svc-name">Prescription Medication</div>
+          <div class="svc-desc">Bring your script and we'll dispense your medication accurately and safely. We work with all major medical aids.</div>
+          <div class="svc-link">Book now →</div>
+        </div>
+        <div class="svc reveal reveal-d2">
+          <div class="svc-ico">🏥</div>
+          <div class="svc-name">Chronic Medication</div>
+          <div class="svc-desc">Managed dispensing for diabetes, hypertension, asthma and more. Easy, reliable repeat refills every month.</div>
+          <div class="svc-link">Register →</div>
+        </div>
+        <div class="svc reveal reveal-d3">
+          <div class="svc-ico">🛒</div>
+          <div class="svc-name">Over-the-Counter Medicine</div>
+          <div class="svc-desc">Pain relief, vitamins, cold & flu, first aid and wellness products — no prescription required. Walk in anytime.</div>
+          <div class="svc-link">View products →</div>
+        </div>
+        <div class="svc reveal reveal-d4">
+          <div class="svc-ico">🩺</div>
+          <div class="svc-name">Health Consultations</div>
+          <div class="svc-desc">One-on-one professional guidance from our registered pharmacist on medication, side effects and wellness.</div>
+          <div class="svc-link">Book a consultation →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ ABOUT ════════ -->
+  <section class="sec" id="about" style="background:var(--white);">
+    <div class="sec-inner">
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="av-stat">
+            <div class="av-stat-num">✅</div>
+            <div class="av-stat-lbl"><strong>Registered Pharmacist</strong>Vusi Ndubane — qualified & experienced</div>
+          </div>
+          <div class="av-stat">
+            <div class="av-stat-num">💳</div>
+            <div class="av-stat-lbl"><strong>All Major Medical Aids</strong>Discovery, Bonitas, Medihelp & more</div>
+          </div>
+          <div class="av-stat">
+            <div class="av-stat-num">🏥</div>
+            <div class="av-stat-lbl"><strong>Chronic Care Specialists</strong>Managed dispensing & refill reminders</div>
+          </div>
+          <div class="pharm-card">
+            <div class="pharm-av">👨‍⚕️</div>
+            <div>
+              <div class="pharm-name">Vusi Ndubane</div>
+              <div class="pharm-role">Registered Pharmacist · Rixile Pharmacy</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <div class="sec-eyebrow">About Us</div>
+          <h2 class="sec-title">Trusted Community Healthcare</h2>
+          <p class="about-para">Rixile Pharmacy is your trusted local pharmacy in Dwarsloop, Mpumalanga. We are committed to providing professional, accessible, and compassionate healthcare services to every patient who walks through our doors.</p>
+          <p class="about-para">Led by registered pharmacist Vusi Ndubane, we take the time to understand your health needs and ensure you receive the right medication, the right advice, and the right care every single time.</p>
+          <div class="checks">
+            <div class="chk"><div class="chk-box">✓</div><div class="chk-txt">Registered pharmacist delivering professional, trusted care</div></div>
+            <div class="chk"><div class="chk-box">✓</div><div class="chk-txt">Works with all major medical aids — Discovery, Bonitas, Medihelp & more</div></div>
+            <div class="chk"><div class="chk-box">✓</div><div class="chk-txt">Conveniently located in Dwarsloop Phase 1, Mpumalanga</div></div>
+            <div class="chk"><div class="chk-box">✓</div><div class="chk-txt">Chronic medication management with easy repeat refills</div></div>
+            <div class="chk"><div class="chk-box">✓</div><div class="chk-txt">Friendly, professional service for individuals and families</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ REVIEWS ════════ -->
+  <section class="sec" id="reviews" style="background:var(--bg);">
+    <div class="sec-inner">
+      <div class="reviews-header reveal">
+        <div>
+          <div class="sec-eyebrow">Patient Reviews</div>
+          <h2 class="sec-title">What Our Patients Say</h2>
+        </div>
+        <div class="rating-summary">
+          <div class="rs-big">4.9</div>
+          <div>
+            <div class="rs-stars">★★★★★</div>
+            <div class="rs-count">Based on 47 reviews</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review cards injected by script.js -->
+      <div class="reviews-grid" id="reviewsGrid"></div>
+
+      <!-- Write a review -->
+      <div class="write-review reveal" style="margin-top:48px;">
+        <div class="wr-title">Leave a Review</div>
+        <div class="wr-sub">Visited Rixile Pharmacy? Share your experience and help others in the community.</div>
+        <div class="wr-stars-pick" id="starPicker">
+          <span class="wr-star" data-val="1">★</span>
+          <span class="wr-star" data-val="2">★</span>
+          <span class="wr-star" data-val="3">★</span>
+          <span class="wr-star" data-val="4">★</span>
+          <span class="wr-star" data-val="5">★</span>
+        </div>
+        <div class="wr-row">
+          <div class="bf-group">
+            <label class="bf-label">Your Name</label>
+            <input class="bf-input" placeholder="Full name" id="wrName"/>
+          </div>
+          <div class="bf-group">
+            <label class="bf-label">Service Used</label>
+            <select class="bf-select" id="wrService">
+              <option>Prescription Medication</option>
+              <option>Chronic Medication</option>
+              <option>Health Consultation</option>
+              <option>Over-the-Counter</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="bf-group">
+          <label class="bf-label">Your Review</label>
+          <textarea class="bf-textarea" placeholder="Share your experience with us…" id="wrText"></textarea>
+        </div>
+        <button class="wr-submit" onclick="submitReview()">Submit Review</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ TRADING HOURS ════════ -->
+  <section class="sec" id="hours" style="background:var(--white);">
+    <div class="sec-inner">
+      <div class="reveal">
+        <div class="sec-eyebrow">When We're Open</div>
+        <h2 class="sec-title">Trading Hours</h2>
+      </div>
+      <div class="hours-layout">
+        <div class="hours-card reveal">
+          <table class="ht" id="hoursTable">
+            <tr><td>Monday</td><td>08:00 – 18:00</td></tr>
+            <tr><td>Tuesday</td><td>08:00 – 18:00</td></tr>
+            <tr><td>Wednesday</td><td>08:00 – 18:00</td></tr>
+            <tr><td>Thursday</td><td>08:00 – 18:00</td></tr>
+            <tr><td>Friday</td><td>08:00 – 18:00</td></tr>
+            <tr><td>Saturday</td><td>08:00 – 15:00</td></tr>
+            <tr><td>Sunday</td><td>09:00 – 14:00</td></tr>
+            <tr><td>Public Holidays</td><td>09:00 – 14:00</td></tr>
+          </table>
+        </div>
+        <div class="reach-card reveal">
+          <div class="rc-ht">Need to reach us?</div>
+          <div class="rc-sub2">Call or send a WhatsApp message during trading hours — we'll respond quickly.</div>
+          <div class="rc-btns">
+            <a href="tel:0137971865" class="rc-btn rc-btn-call"><span>📞</span> 013 797 1865</a>
+            <a href="https://wa.me/27827157715" target="_blank" class="rc-btn rc-btn-wa"><span>💬</span> 082 715 7715</a>
+            <a href="mailto:Mpiya001@gmail.com" class="rc-btn rc-btn-email"><span>📧</span> Mpiya001@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ BOOKING ════════ -->
+  <section class="sec" id="booking" style="background:var(--bg);">
+    <div class="sec-inner">
+      <div class="booking-layout">
+        <div class="booking-info reveal">
+          <div class="sec-eyebrow">Appointments</div>
+          <h2 class="sec-title">Book Your Visit</h2>
+          <p class="booking-info-desc">Skip the waiting — book your pharmacy appointment online and we'll have everything ready for you when you arrive.</p>
+          <div class="booking-steps">
+            <div class="bstep">
+              <div class="bstep-num">1</div>
+              <div>
+                <div class="bstep-title">Fill in the form</div>
+                <div class="bstep-desc">Tell us your name, contact, service needed and preferred time.</div>
+              </div>
+            </div>
+            <div class="bstep">
+              <div class="bstep-num">2</div>
+              <div>
+                <div class="bstep-title">We confirm your booking</div>
+                <div class="bstep-desc">We'll call or WhatsApp you within 30 minutes to confirm.</div>
+              </div>
+            </div>
+            <div class="bstep">
+              <div class="bstep-num">3</div>
+              <div>
+                <div class="bstep-title">Visit us at your time</div>
+                <div class="bstep-desc">Walk in at your confirmed time — no long queues.</div>
+              </div>
+            </div>
+          </div>
+          <div class="booking-also">
+            <div class="ba-title">Prefer to reach us directly?</div>
+            <div class="ba-options">
+              <div class="ba-opt"><span>📞</span> Call: <strong>013 797 1865</strong></div>
+              <div class="ba-opt"><span>💬</span> WhatsApp: <strong>082 715 7715</strong></div>
+              <div class="ba-opt"><span>📧</span> Email: <strong>Mpiya001@gmail.com</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Full booking form -->
+        <div class="booking-form reveal">
+          <div class="bf-title">📅 Book an Appointment</div>
+          <div class="bf-row">
+            <div class="bf-group">
+              <label class="bf-label">First Name</label>
+              <input class="bf-input" placeholder="First name" id="bfFirst"/>
+            </div>
+            <div class="bf-group">
+              <label class="bf-label">Last Name</label>
+              <input class="bf-input" placeholder="Last name" id="bfLast"/>
+            </div>
+          </div>
+          <div class="bf-group">
+            <label class="bf-label">Phone / WhatsApp Number</label>
+            <input class="bf-input" placeholder="+27 / 0XX XXX XXXX" id="bfPhone"/>
+          </div>
+          <div class="bf-group">
+            <label class="bf-label">Email Address (optional)</label>
+            <input class="bf-input" type="email" placeholder="your@email.com" id="bfEmail"/>
+          </div>
+          <div class="bf-group">
+            <label class="bf-label">Service Required</label>
+            <select class="bf-select" id="bfService">
+              <option value="">Select a service…</option>
+              <option>Prescription Medication</option>
+              <option>Chronic Medication Refill</option>
+              <option>Health Consultation</option>
+              <option>Over-the-Counter Advice</option>
+              <option>Vaccination</option>
+              <option>Blood Pressure Check</option>
+              <option>Glucose Testing</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="bf-row">
+            <div class="bf-group">
+              <label class="bf-label">Preferred Date</label>
+              <input class="bf-input" type="date" id="bfDate"/>
+            </div>
+            <div class="bf-group">
+              <label class="bf-label">Preferred Time</label>
+              <select class="bf-select" id="bfTime">
+                <option>08:00</option><option>09:00</option><option>10:00</option>
+                <option>11:00</option><option>12:00</option><option>14:00</option>
+                <option>15:00</option><option>16:00</option><option>17:00</option>
+              </select>
+            </div>
+          </div>
+          <div class="bf-group">
+            <label class="bf-label">Additional Notes (optional)</label>
+            <textarea class="bf-textarea" placeholder="Describe your need, mention any medication names, or ask a question…" id="bfNotes"></textarea>
+          </div>
+          <button class="bf-submit" onclick="submitBooking()">📅 Confirm My Appointment</button>
+          <div class="bf-note">We'll confirm via WhatsApp or phone call within 30 minutes of submission.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ CONTACT ════════ -->
+  <section class="sec" id="contact" style="background:var(--bg);">
+    <div class="sec-inner">
+      <div class="reveal">
+        <div class="sec-eyebrow">Find Us</div>
+        <h2 class="sec-title">Visit Rixile Pharmacy</h2>
+        <p class="sec-desc">Located in Dwarsloop Phase 1, Mpumalanga — accessible and convenient for the whole community.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-card reveal">
+          <div class="ditem"><div class="dico">📍</div><div><div class="dlbl">Address</div><div class="dval">Dwarsloop, Phase 1<br/>Mpumalanga, South Africa</div></div></div>
+          <div class="ditem"><div class="dico">📞</div><div><div class="dlbl">Phone</div><div class="dval"><a href="tel:0137971865">013 797 1865</a></div></div></div>
+          <div class="ditem"><div class="dico">💬</div><div><div class="dlbl">WhatsApp</div><div class="dval"><a href="https://wa.me/27827157715" target="_blank">082 715 7715</a></div></div></div>
+          <div class="ditem"><div class="dico">📧</div><div><div class="dlbl">Email</div><div class="dval"><a href="mailto:Mpiya001@gmail.com">Mpiya001@gmail.com</a></div></div></div>
+          <div class="ditem"><div class="dico">👨‍⚕️</div><div><div class="dlbl">Pharmacist</div><div class="dval">Vusi Ndubane</div></div></div>
+        </div>
+        <div class="map-wrap reveal">
+          <iframe src="https://maps.google.com/maps?q=Dwarsloop+Mpumalanga+South+Africa&t=&z=14&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ CTA BANNER ════════ -->
+  <section class="cta-banner">
+    <div class="cta-inner">
+      <div class="cta-tag">💊 Rixile Pharmacy · Dwarsloop</div>
+      <h2>Ready to Visit or Book Today?</h2>
+      <p>Book an appointment online, call us, or send a WhatsApp message — we'll make sure you're taken care of quickly and professionally.</p>
+      <div class="cta-btns">
+        <button class="cta-btn cta-book" onclick="scrollToBooking()"><span>📅</span> Book Appointment</button>
+        <a href="https://wa.me/27827157715?text=Hi%20Rixile%20Pharmacy%2C%20I'd%20like%20to%20enquire." target="_blank" class="cta-btn cta-wa"><span>💬</span> WhatsApp Now</a>
+        <a href="tel:0137971865" class="cta-btn cta-call"><span>📞</span> Call 013 797 1865</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════ FOOTER ════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-ico">💊</div>
+          <div class="footer-brand-name">Rixile <span>Pharmacy</span></div>
+          <div class="footer-brand-sub">Your trusted community pharmacy in Dwarsloop Phase 1, Mpumalanga. Professional care, close to home.</div>
+          <div class="footer-social">
+            <button class="fsoc" title="Facebook">📘</button>
+            <button class="fsoc" title="WhatsApp" onclick="window.open('https://wa.me/27827157715','_blank')">💬</button>
+            <button class="fsoc" title="Email" onclick="window.location='mailto:Mpiya001@gmail.com'">📧</button>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Services</div>
+          <div class="footer-col-links">
+            <a href="#services">Prescription Medication</a>
+            <a href="#services">Chronic Medication</a>
+            <a href="#services">Over-the-Counter</a>
+            <a href="#services">Health Consultations</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Quick Links</div>
+          <div class="footer-col-links">
+            <a href="#home">Home</a>
+            <a href="#booking">Book Appointment</a>
+            <a href="#about">About Us</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#hours">Trading Hours</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <div class="footer-col-links">
+            <a href="tel:0137971865">📞 013 797 1865</a>
+            <a href="https://wa.me/27827157715" target="_blank">💬 082 715 7715</a>
+            <a href="mailto:Mpiya001@gmail.com">📧 Mpiya001@gmail.com</a>
+            <a href="#contact">📍 Dwarsloop, Phase 1</a>
+            <a href="#contact">🗺️ Mpumalanga, SA</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026 Rixile Pharmacy · All rights reserved · Dwarsloop, Mpumalanga</div>
+        <div class="footer-credit">Website by <a href="https://pjsynapse.netlify.app" target="_blank" style="color:#4ade80;font-weight:800;font-size:13px;letter-spacing:.3px;text-shadow:0 0 12px rgba(74,222,128,0.5);border-bottom:1px solid rgba(74,222,128,0.35);padding-bottom:1px;">⚡ Synapse Systems</a></div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ════════ FLOATING WHATSAPP ════════ -->
+  <a class="wa-float" href="https://wa.me/27827157715" target="_blank" title="WhatsApp Rixile Pharmacy">💬</a>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Booking confirmation modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title">✅ Appointment Booked!</div>
+        <button class="modal-close" onclick="closeModal()">✕</button>
+      </div>
+      <div class="modal-body">
+        <div style="text-align:center;padding:12px 0 24px;">
+          <div style="font-size:56px;margin-bottom:16px;">📅</div>
+          <div style="font-size:18px;font-weight:800;color:var(--text);margin-bottom:8px;">Thank you, <span id="modalName"></span>!</div>
+          <div style="font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:20px;">Your appointment request for <strong id="modalService"></strong> has been received. We'll confirm your booking via WhatsApp or phone call within <strong>30 minutes</strong>.</div>
+          <div style="background:var(--teal-lt);border-radius:10px;padding:16px;border:1px solid rgba(0,137,123,.15);text-align:left;margin-bottom:20px;">
+            <div style="font-size:12px;font-weight:700;color:var(--teal);margin-bottom:8px;">📋 Booking Summary</div>
+            <div id="modalSummary" style="font-size:13px;color:var(--muted);line-height:1.8;"></div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+            <a href="https://wa.me/27827157715" target="_blank" id="modalWABtn" class="nav-btn nav-btn-wa" style="padding:12px 20px;">💬 Chat on WhatsApp</a>
+            <button class="nav-btn nav-btn-ghost" onclick="closeModal()" style="padding:12px 20px;">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ════════ ADMIN PANEL ════════ -->
+  <!-- Access: tap "Synapse Systems" in footer 5 times quickly -->
+  <div class="admin-overlay" id="adminPanel">
+    <div class="admin-panel">
+      <div class="admin-head">
+        <div class="admin-title">🔐 Review Admin Panel</div>
+        <button class="admin-close" onclick="closeAdminPanel()">✕</button>
+      </div>
+      <div class="admin-body">
+        <div class="admin-tabs">
+          <button class="admin-tab active" onclick="switchAdminTab('pending',this)">
+            Pending <span class="admin-pending-badge" id="pendingBadge">0</span>
+          </button>
+          <button class="admin-tab" onclick="switchAdminTab('approved',this)">
+            Live Reviews
+          </button>
+        </div>
+        <div class="admin-tab-content active" id="tab-pending">
+          <div class="admin-section-title">Awaiting Approval</div>
+          <div id="adminPending"></div>
+        </div>
+        <div class="admin-tab-content" id="tab-approved">
+          <div class="admin-section-title">Currently Live (max 4)</div>
+          <div id="adminApproved"></div>
+        </div>
+      </div>
+    <
+        <div class="admin-tab-content" id="tab-approved">
+          <div class="admin-section-title">Currently Live (max 4)</div>
+          <div id="adminApproved"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
